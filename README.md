@@ -1,0 +1,1 @@
+# whoop-rt82-privacy
